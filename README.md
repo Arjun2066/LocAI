@@ -1,6 +1,10 @@
 
 # LocAI
 
+<div align="center">
+  <img src="assets/locAI_PIC.pngLocAI_PIC.png" alt="LocAI Logo" width="500"/>
+</div>
+
 ### Your research workspace. Your AI. Your device.
 
 LocAI is an open-source, browser-based AI research workspace designed to help you organize documents, search knowledge semantically, and conduct research using locally running AI models.
