@@ -2,7 +2,7 @@
 # LocAI
 
 <div align="center">
-  <img src="assets/locAI_PIC.pngLocAI_PIC.png" alt="LocAI Logo" width="500"/>
+  <img src="assets/locAI_PIC.png" alt="LocAI Logo" width="500"/>
 </div>
 
 ### Your research workspace. Your AI. Your device.
